@@ -31,7 +31,7 @@
     <div class="hero-header">
       <div class="hero-meta">
         <div class="hero-meta-title">The Inside of My Head</div>
-        <div class="hero-meta-subtitle">Last Updated Feb 28, 2026</div>
+        <div class="hero-meta-subtitle">Last Updated Dec 2, 2026</div>
       </div>
     </div>
   </div>
@@ -53,11 +53,12 @@
       Computer Science at Rutgers University, advised by
       <a href="https://www.cs.rutgers.edu/people/professors/details/vladimir-pavlovic" target="_blank">
         Prof. Vladimir Pavlovic
-      </a> and also fortunate to work with <a href="https://www.cs.rutgers.edu/people/professors/details/dimitris-metaxas" target="_blank">
+      </a> and <a href="https://chengzhi-mao.github.io/" target="_blank">
+        Prof. Chengzhi Mao
+      </a>, and also fortunate to work with <a href="https://www.cs.rutgers.edu/people/professors/details/dimitris-metaxas" target="_blank">
         Prof. Dimitris Metaxas
       </a>. Echoing Richard Feynman’s quote that “what I cannot create,
       I do not understand,” my research focuses on generative modeling, with a current emphasis on advancing one-step diffusion/flow-based models. 
-      More recently, I have also been extending these concepts to the language domain.
     </p>
   </section>
 
@@ -70,6 +71,26 @@
   <section class="projects-section" id="projects">
   
     <div class="project-grid">
+
+      <article class="project-card">
+        <div class="project-thumb">
+          <img src="data/images/pubs/sFD.png" alt="sFD: high-resolution image generation sample">
+        </div>
+        <div class="project-body">
+          <h3>Scaling Representation Fréchet Loss to High-Resolution Few-Step Image Generation</h3>
+          <p>
+            <strong>sFD</strong> is a distributional post-training framework for <strong>few-step text-to-image generation at up to 2048 × 2048 resolution</strong>.
+            We scale representation Fréchet loss through global–local feature matching, perceptual reconstruction, and adversarial supervision, suppressing periodic artifacts while restoring fine detail.
+            Across three latent- and pixel-space generators, sFD achieves perceptual quality and text alignment comparable to multi-step teachers.
+          </p>
+          <a class="project-tag">
+            FEW-STEP GENERATION
+          </a>
+          <a class="project-tag">
+            HIGH-RESOLUTION GENERATION
+          </a>
+        </div>
+      </article>
 
       <article class="project-card">
         <div class="project-thumb">
@@ -87,7 +108,7 @@
             We show theoretically that trajectory-level distillation enables few-step decoding by reducing factorization error, and empirically that T3D consistently outperforms existing few-step decoding baselines.
           </p>
           <a class="project-link" href="https://arxiv.org/pdf/2602.12262" target="_blank">
-            Arxiv
+            Arxiv (<span style="text-transform: none;">NeurIPS</span> 2026)
           </a>
           <a class="project-link" href="https://github.com/Tyrion58/T3D" target="_blank">
             Code
