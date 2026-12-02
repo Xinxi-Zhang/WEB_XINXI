@@ -20,6 +20,17 @@ const AUTHOR_URL = {
     "quan-dao": "https://scholar.google.com/citations?user=g0RS3_kAAAAJ&hl=en",
     "alen-mrdovic": "https://www.linkedin.com/in/alen-mrdovic-615b881b6/",
     "chengzhi-mao": "https://scholar.google.com/citations?user=pTTEiHUAAAAJ&hl=en",
+    "zongze-wu": "https://betterze.github.io/website/",
+    "haitian-zheng": "https://scholar.google.com/citations?user=hLG8AmwAAAAJ",
+    "connelly-barnes": "https://connellybarnes.com/",
+    "xiaohang-zhan": "https://scholar.google.com/citations?user=QfquhDEAAAAJ&hl=en",
+    "xiaoyang-liu": "https://www.linkedin.com/in/xiaoyang-liu-315b5b86",
+    "mang-tik-chiu": "https://scholar.google.com/citations?user=TZMDZPwAAAAJ&hl=en",
+    "yifan-gong": "https://scholar.google.com/citations?user=U_gevVgAAAAJ&hl=en",
+    "ding-liu": "https://www.linkedin.com/in/liudingdavy",
+    "sohrab-amirghodsi": "https://www.linkedin.com/in/sohrab-amirghodsi-a89548a3",
+    "eli-shechtman": "https://scholar.google.com/citations?user=B_FTboQAAAAJ",
+    "haoran-you": "https://scholar.google.com/citations?user=YJWCW8gAAAAJ",
   };
   
   // linkify any <p class="project-authors"> that contains plain names
